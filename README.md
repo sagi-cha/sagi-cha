@@ -31,12 +31,10 @@ $ sagi --status
 
 <div align="center">
 
-<img height="165" src="https://raw.githubusercontent.com/sagi-cha/sagi-cha/main/assets/stats-card.svg" alt="sagi-cha GitHub stats" />
-<img height="165" src="https://raw.githubusercontent.com/sagi-cha/sagi-cha/main/assets/top-langs.svg" alt="sagi-cha top languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=sagi-cha&show_icons=true&title_color=2dd4bf&text_color=e6edf3&icon_color=2dd4bf&bg_color=0d1117&border_color=30363d&include_all_commits=true" alt="sagi-cha GitHub stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sagi-cha&layout=compact&title_color=2dd4bf&text_color=e6edf3&bg_color=0d1117&border_color=30363d&langs_count=8" alt="sagi-cha top languages" />
 <br/>
-<img src="https://raw.githubusercontent.com/sagi-cha/sagi-cha/main/assets/streak-card.svg" alt="sagi-cha contribution streak" />
-<br/>
-<img src="https://raw.githubusercontent.com/sagi-cha/sagi-cha/main/assets/heatmap.svg" alt="sagi-cha's contribution chart" />
+<img width="800" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=sagi-cha&stats=true&theme=custom&colors=161b22,134e4a,0f766e,14b8a6,2dd4bf&bg=0d1117&border=30363d&accent=2dd4bf" alt="sagi-cha's isometric contributions graph" />
 
 </div>
 
