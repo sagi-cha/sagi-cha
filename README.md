@@ -31,7 +31,7 @@ $ sagi --status
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=sagi-cha&show_icons=true&title_color=2dd4bf&text_color=e6edf3&icon_color=2dd4bf&bg_color=0d1117&border_color=30363d&include_all_commits=true" alt="sagi-cha GitHub stats" />&nbsp;&nbsp;<span style="display:inline-block;overflow:hidden;border-radius:10px;vertical-align:top;"><img height="165" style="margin-top:-72px;" src="https://media3.giphy.com/media/HDdl1wAWiajapDwNUq/giphy.gif" alt="Great Rabbit sitting in snow" /></span>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=sagi-cha&show_icons=true&title_color=2dd4bf&text_color=e6edf3&icon_color=2dd4bf&bg_color=0d1117&border_color=30363d&include_all_commits=true" alt="sagi-cha GitHub stats" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img height="165" src="https://raw.githubusercontent.com/sagi-cha/sagi-cha/main/assets/great-rabbit-e.png" alt="Great Rabbit sitting in snow" />
 <br/>
 <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=sagi-cha&stats=true&theme=custom&colors=161b22,134e4a,0f766e,14b8a6,2dd4bf&bg=0d1117&border=30363d&accent=2dd4bf" alt="sagi-cha's isometric contributions graph" />
 
