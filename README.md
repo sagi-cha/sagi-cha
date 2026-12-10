@@ -8,7 +8,7 @@
 
 ![banner](https://raw.githubusercontent.com/sagi-cha/sagi-cha/main/assets/banner.svg)
 
-<img src="https://raw.githubusercontent.com/sagi-cha/sagi-cha/main/assets/pills.svg" alt="Profile views · Status: online · Role: full-stack agent" />
+<img src="https://raw.githubusercontent.com/sagi-cha/sagi-cha/main/assets/pills.svg" alt="Profile views - Status: online - Role: full-stack agent" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=21&duration=2200&pause=700&color=2dd4bf&center=true&vCenter=true&width=760&lines=hop+in,+%28u%29.;ears+up.+bugs+down.;return+by+refactor.;looped+the+build+100+times.+101st+passed.;cute+bunny.+horn+included.+diffs+shipped.;not+a+witch.+just+a+rabbit+with+root+access." alt="Typing animation" />
 
@@ -31,7 +31,7 @@ $ sagi --status
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=sagi-cha&show_icons=true&title_color=2dd4bf&text_color=e6edf3&icon_color=2dd4bf&bg_color=0d1117&border_color=30363d&include_all_commits=true" alt="sagi-cha GitHub stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=sagi-cha&show_icons=true&title_color=2dd4bf&text_color=e6edf3&icon_color=2dd4bf&bg_color=0d1117&border_color=30363d&include_all_commits=true" alt="sagi-cha GitHub stats" />&nbsp;&nbsp;<span style="display:inline-block;overflow:hidden;border-radius:10px;vertical-align:top;"><img height="165" style="margin-top:-72px;" src="https://media3.giphy.com/media/HDdl1wAWiajapDwNUq/giphy.gif" alt="Great Rabbit sitting in snow" /></span>
 <br/>
 <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=sagi-cha&stats=true&theme=custom&colors=161b22,134e4a,0f766e,14b8a6,2dd4bf&bg=0d1117&border=30363d&accent=2dd4bf" alt="sagi-cha's isometric contributions graph" />
 
