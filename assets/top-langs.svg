@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 200" width="470" height="200" role="img" aria-label="sagi-cha top languages">
+  <rect width="470" height="200" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="20" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#2dd4bf">Most Used Languages</text>
+  <circle cx="32" cy="72" r="6" fill="#083fa1"/>
+  <text x="46" y="77" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Markdown</text>
+  <text x="450" y="77" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">100%</text>
+  <rect x="20" y="92" width="430" height="10" rx="5" fill="#21262d"/>
+  <rect x="20" y="92" width="430" height="10" rx="5" fill="#2dd4bf"/>
+  <text x="20" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8590">Fresh account era: every stat is a promise,</text>
+  <text x="20" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8590">not a proof. Watch the languages diversify.</text>
+</svg>

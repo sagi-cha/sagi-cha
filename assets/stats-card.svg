@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 200" width="470" height="200" role="img" aria-label="sagi-cha GitHub stats">
+  <rect width="470" height="200" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="20" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#2dd4bf">sagi-cha&#8217;s GitHub Stats</text>
+  <circle cx="408" cy="52" r="30" fill="none" stroke="#2dd4bf" stroke-width="5"/>
+  <text x="408" y="61" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#2dd4bf">C</text>
+  <text x="20" y="78" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Total Stars Earned</text><text x="330" y="78" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">0</text>
+  <text x="20" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Total Commits (all time)</text><text x="330" y="102" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">1</text>
+  <text x="20" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Pull Requests</text><text x="330" y="126" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">0</text>
+  <text x="20" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Issues</text><text x="330" y="150" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">0</text>
+  <text x="20" y="174" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Contributed to (repos)</text><text x="330" y="174" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">1</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 132" width="560" height="132" role="img" aria-label="sagi-cha contribution streak">
+  <rect width="560" height="132" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <line x1="186" y1="24" x2="186" y2="108" stroke="#30363d"/>
+  <line x1="374" y1="24" x2="374" y2="108" stroke="#30363d"/>
+  <text x="93" y="66" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#2dd4bf">4</text><text x="93" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#58a6ff">Total Contributions</text><text x="93" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#7d8590">Dec 10 - Present</text>
+  <text x="280" y="66" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#2dd4bf">1</text><text x="280" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#58a6ff">Current Streak</text><text x="280" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#7d8590">Dec 10</text>
+  <text x="467" y="66" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#2dd4bf">1</text><text x="467" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#58a6ff">Longest Streak</text><text x="467" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#7d8590">Dec 10</text>
+</svg>
